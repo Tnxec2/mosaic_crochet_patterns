@@ -1,5 +1,12 @@
 # Mosaic crochet patterns catalog
 
+## We do recover
+
+Image: [We do recover](patterns/we_do_recover.png) 
+
+JSON: [pattern](patterns/we_do_recover_mosaic_crochet_pattern.json)
+
+
 ## Lady Di Sheep
 
 Image: [Lady Di Sheep](patterns/Lady_Di_sheep.png) 
