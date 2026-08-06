@@ -6,7 +6,7 @@ Image: [Amber Run Lion](patterns/Amber_Run_Lion_Mosaic_Crochet_Pattern.png)
 
 JSON: [pattern](patterns/Amber_Run_Lion_Mosaic_Crochet_Pattern.json)
 
-### small
+### Amber Run Lion Mosaic Crochet Pattern 70x70 
 
 Image: [Amber Run Lion 70x70](patterns/Amber_Run_Lion_Mosaic_Crochet_Pattern_70x70.png) 
 
