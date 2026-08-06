@@ -2,15 +2,15 @@
 
 ## Amber Run Lion Mosaic Crochet Pattern 
 
-Image: [Amber Run Lion](patterns/Amber Run Lion Mosaic Crochet Pattern.png) 
+Image: [Amber Run Lion](patterns/Amber_Run_Lion_Mosaic_Crochet_Pattern.png) 
 
-JSON: [pattern](patterns/Amber Run Lion Mosaic Crochet Pattern.json)
+JSON: [pattern](patterns/Amber_Run_Lion_Mosaic_Crochet_Pattern.json)
 
 ### small
 
-Image: [Amber Run Lion 70x70](patterns/Amber Run Lion Mosaic Crochet Pattern 70x70.png) 
+Image: [Amber Run Lion 70x70](patterns/Amber_Run_Lion_Mosaic_Crochet_Pattern_70x70.png) 
 
-JSON: [pattern](patterns/Amber Run Lion Mosaic Crochet Pattern 70x70.json)
+JSON: [pattern](patterns/Amber_Run_Lion_Mosaic_Crochet_Pattern_70x70.json)
 
 
 ## We do recover
