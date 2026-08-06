@@ -1,5 +1,18 @@
 # Mosaic crochet patterns catalog
 
+## Amber Run Lion Mosaic Crochet Pattern 
+
+Image: [Amber Run Lion](patterns/Amber Run Lion Mosaic Crochet Pattern.png) 
+
+JSON: [pattern](patterns/Amber Run Lion Mosaic Crochet Pattern.json)
+
+### small
+
+Image: [Amber Run Lion 70x70](patterns/Amber Run Lion Mosaic Crochet Pattern 70x70.png) 
+
+JSON: [pattern](patterns/Amber Run Lion Mosaic Crochet Pattern 70x70.json)
+
+
 ## We do recover
 
 Image: [We do recover](patterns/we_do_recover.png) 
