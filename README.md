@@ -1,5 +1,17 @@
 # Mosaic crochet patterns catalog
 
+## Om Yoga
+
+Image: [Om Yoga](patterns/mosaic_crochet-om_yoga.png)
+
+JSON: [pattern](patterns/mosaic_crochet-om_yoga.json)
+
+## Lotus
+
+Image: [Lotus](patterns/mosaic_crochet-lotus.png)
+
+JSON: [pattern](patterns/mosaic_crochet-lotus.json)
+
 ## Cat on the wall
 
 Image: [Cat on the wall](patterns/mosaic_crochet-cat_on_the_wall.png)
