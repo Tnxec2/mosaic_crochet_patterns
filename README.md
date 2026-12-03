@@ -2,8 +2,9 @@
 
 ## Cat on the wall
 
-Image: [Cat on the wall](pattern/mosaic crochet - cat on the wall.png)
-JSON: [pattern](./pattern/mosaic crochet - cat on the wall.json)
+Image: [Cat on the wall](<pattern/mosaic crochet - cat on the wall.png>)
+
+JSON: [pattern](<pattern/mosaic crochet - cat on the wall.json>)
 
 ## Amber Run Lion Mosaic Crochet Pattern 
 
