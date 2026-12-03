@@ -2,9 +2,9 @@
 
 ## Cat on the wall
 
-Image: [Cat on the wall](pattern/mosaic_crochet-cat_on_the_wall.png)
+Image: [Cat on the wall](patterns/mosaic_crochet-cat_on_the_wall.png)
 
-JSON: [pattern](pattern/mosaic_crochet-cat_on_the_wall.json)
+JSON: [pattern](patterns/mosaic_crochet-cat_on_the_wall.json)
 
 ## Amber Run Lion Mosaic Crochet Pattern 
 
